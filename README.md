@@ -194,11 +194,13 @@ A successful response confirms that the backend is running.
 - Advanced job recommendation algorithms.
 - Integration with additional job portals.
 
-## 👩‍💻 Developer
+## 👩‍💻 Developers
 
+**Maheena**
 **Pavithra**
 
 GitHub: [@Maheena31](https://github.com/Maheena31)
+GitHub: [@pavithra-pavi-k](https://github.com/pavithra-pavi-k)
 
 ## 📄 License
 
